@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>オリジナルサイト</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <nav id="navi">
+          <ul class="nav-menu">
+            <li><a href="#footer">The Universe</a></li>
+            <li><a href="#planets">Planets</a></li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#sns">SNS</a></li>
+          </ul>
+        </nav>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="mask"></div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="mainvisual">
+          <img src="img/Universe1.jpg" alt="宇宙の画像" />
+
+          <h1>Planets of the solar system</h1>
+
+          <div class="frame" id="planets">
+            <a href="/planet.html">
+              <button class="custom-btn btn-3"><span>Planets</span></button>
+            </a>
+          </div>
+        </div>
+
+        <section id="intro-earth">
+          <div class="text fadein">
+            <img src="img/Earth2.jpg" alt="地球の画像" />
+
+            <div class="contents">
+              <h2 class="sec-title">Our Earth</h2>
+
+              <p>
+                Our Earth (私たちの地球)は、太陽系の第三惑星です。<br />
+                多様な生命が存在する奇跡の星と言われています。<br />表面の70%が水で覆われています。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="introduction">
+          <h2 class="sec-title">太陽系惑星は８つの惑星</h2>
+          <h3>
+            太陽から最も近いMercury(水星）<br />太陽から最も遠いNeputune(海王星)
+          </h3>
+          <p>
+            私たちの地球以外にも、Venus(金星）Mars(火星）
+            Jupiter(木星）Saturn(土星）Uranus（天王星）
+            Neputune(海王星）があります。
+          </p>
+
+          <div class="frame1">
+            <a href="/introduction.html">
+              <button class="custom-btn btn-3">
+                <span>Introduction to the planets</span>
+              </button>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="container">
+        <a class="logo" href="index.html">The Universe</a>
+
+        <ul class="sns-icon" id="sns">
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://x.com/?lang=ja">X</a></li>
+          <li><a href="https://www.facebook.com/?locale=ja_JP">Facebook</a></li>
+        </ul>
+
+        <p class="copyright">@2025 The Universe</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
